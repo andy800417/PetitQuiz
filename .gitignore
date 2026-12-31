@@ -1,0 +1,16 @@
+# Godot 4
+.godot/
+*.translation
+.DS_Store
+*.tmp
+*~
+
+# Full font used only to rebuild the subset. The game ships the subset.
+tools/NotoSansCJKtc-Regular.otf
+
+# Local editor / export scratch
+build/
+export.cfg
+tests/*.log
+.vscode/
+.idea/
